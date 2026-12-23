@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798013881856,
+  "lastUpdate": 1798040794806,
   "repoUrl": "https://github.com/hyoklee/h5py",
   "entries": {
     "Benchmark": [
@@ -9433,6 +9433,45 @@ window.BENCHMARK_DATA = {
           {
             "name": "Threaded Read Time (4-threaded 3x64 slices)",
             "value": 2.311,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "hyoklee@hdfgroup.org",
+            "name": "H. Joe Lee",
+            "username": "hyoklee"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "443738bd5977bf8b907852c4b4306e47fe131feb",
+          "message": "Merge branch 'h5py:master' into master",
+          "timestamp": "2026-12-23T09:40:39-06:00",
+          "tree_id": "9df6d58e861632c4db165c8d06265be64e542374",
+          "url": "https://github.com/hyoklee/h5py/commit/443738bd5977bf8b907852c4b4306e47fe131feb"
+        },
+        "date": 1798040793695,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Write Time",
+            "value": 10.784,
+            "unit": "seconds"
+          },
+          {
+            "name": "Sequential Read Time (3x64 slices)",
+            "value": 3.406,
+            "unit": "seconds"
+          },
+          {
+            "name": "Threaded Read Time (4-threaded 3x64 slices)",
+            "value": 3.313,
             "unit": "seconds"
           }
         ]
